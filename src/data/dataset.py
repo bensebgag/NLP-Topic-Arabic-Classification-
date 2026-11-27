@@ -46,6 +46,6 @@ def make_loaders(batch_size: int = 64, seed: int = RANDOM_SEED,
             ds,
             batch_size=batch_size,
             shuffle=(name == "train"),
-            generator=torch.Generater().manual_seed(seed) if name == "train" else None,
+            generator=torch.Generator().manual_seed(seed) if name == "train" else None,
         )
     return loaders
